@@ -1,0 +1,4 @@
+# Local audit output — contains tenant or Falcon host data
+*.csv
+.DS_Store
+Thumbs.db
